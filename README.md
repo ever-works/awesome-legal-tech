@@ -5,7 +5,7 @@ A curated directory of legal-tech software: practice management, legal AI, contr
 ## 📑 Table of Contents
 
 - [Contract Lifecycle Management (4)](#contract-lifecycle-management)
-- [Document Automation (2)](#document-automation)
+- [Document Automation (3)](#document-automation)
 - [E-Discovery (4)](#e-discovery)
 - [Legal AI (Research & Drafting) (4)](#legal-ai-research--drafting)
 - [Legal Billing (2)](#legal-billing)
@@ -22,6 +22,7 @@ A curated directory of legal-tech software: practice management, legal AI, contr
 ## Document Automation
 
 - [DocuSign](https://www.docusign.com/) - Electronic signature and agreement cloud platform. Automates contract workflows and signatures. Paid subscription. ([Read more](/details/docusign.md)) `Paid` `Cloud` `API`
+- [Notificamos](https://notificamos.com.br/) - Notificamos is a Brazilian platform for sending extrajudicial notices by email, SMS and WhatsApp with a digital proof of delivery. Each notice keeps an evidence trail with integrity hashes, delivery events, a time stamp when applicable and a technical report, plus a public page to check its authenticity. Paid, with per-notice credits or monthly plans. ([Read more](/details/notificamos.md)) `Paid` `Cloud` `API`
 - [PandaDoc](https://www.pandadoc.com/) - Document automation software for creating, approving, and e-signing proposals and contracts. Offers free plan. Freemium model. ([Read more](/details/pandadoc.md)) `Freemium` `Paid` `Cloud` `API`
 
 ## E-Discovery
